@@ -460,3 +460,13 @@ font-size:42px;
 }
 
 }
+.hidden{
+    opacity:0;
+    transform:translateY(80px);
+    transition:all 1.1s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
