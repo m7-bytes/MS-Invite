@@ -1,1 +1,462 @@
+/* ===========================
+   M&S Wedding Website
+=========================== */
 
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#070707;
+
+    color:#E8D5A5;
+
+    font-family:'Inter',sans-serif;
+
+    overflow-x:hidden;
+
+}
+
+/* Loader */
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#070707;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+.loader-inner{
+
+    text-align:center;
+
+}
+
+.loader-inner h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:70px;
+
+    font-weight:500;
+
+    letter-spacing:8px;
+
+}
+
+.loader-bar{
+
+    width:220px;
+
+    height:2px;
+
+    background:#2f2f2f;
+
+    margin:25px auto;
+
+    overflow:hidden;
+
+}
+
+.loader-bar span{
+
+    display:block;
+
+    width:0%;
+
+    height:100%;
+
+    background:#D4AF37;
+
+    animation:loading 2.2s forwards;
+
+}
+
+@keyframes loading{
+
+    to{
+
+        width:100%;
+
+    }
+
+}
+
+/* Hero */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+.hero-content{
+
+    max-width:900px;
+
+}
+
+.arabic{
+
+    font-size:20px;
+
+    letter-spacing:2px;
+
+    opacity:.75;
+
+    margin-bottom:70px;
+
+}
+
+.monogram{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:34px;
+
+    letter-spacing:12px;
+
+    color:#C8A15A;
+
+    margin-bottom:45px;
+
+}
+
+.hero h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:90px;
+
+    line-height:1.05;
+
+    font-weight:500;
+
+}
+
+.hero h1 span{
+
+    font-size:55px;
+
+    color:#C8A15A;
+
+}
+
+.welcome{
+
+    width:70%;
+
+    margin:50px auto;
+
+    color:#d4d4d4;
+
+    font-size:20px;
+
+    line-height:1.9;
+
+}
+
+.date{
+
+    margin-top:25px;
+
+    font-size:28px;
+
+    letter-spacing:6px;
+
+    color:#C8A15A;
+
+}
+
+.scroll{
+
+    margin-top:90px;
+
+    color:#888;
+
+    animation:float 2s infinite;
+
+}
+
+@keyframes float{
+
+    50%{
+
+        transform:translateY(10px);
+
+    }
+
+}
+
+/* Events */
+
+.events{
+
+    padding:120px 10%;
+
+}
+
+.section-title{
+
+    text-align:center;
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:55px;
+
+    margin-bottom:90px;
+
+}
+
+.event-card{
+
+    border:1px solid rgba(212,175,55,.25);
+
+    border-radius:18px;
+
+    padding:60px;
+
+    margin-bottom:60px;
+
+    transition:.4s;
+
+    background:rgba(255,255,255,.02);
+
+}
+
+.event-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#D4AF37;
+
+}
+
+.event-card h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:46px;
+
+    margin-bottom:25px;
+
+}
+
+.event-card p{
+
+    color:#ddd;
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+
+.event-card a{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    color:#D4AF37;
+
+    text-decoration:none;
+
+    border-bottom:1px solid #D4AF37;
+
+    padding-bottom:4px;
+
+}
+
+/* RSVP */
+
+.rsvp{
+
+    padding:120px 10%;
+
+    text-align:center;
+
+}
+
+.rsvp h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:55px;
+
+    margin-bottom:25px;
+
+}
+
+.rsvp p{
+
+    margin-bottom:50px;
+
+    color:#ddd;
+
+}
+
+form{
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+input,
+select{
+
+    width:100%;
+
+    padding:18px;
+
+    margin-bottom:20px;
+
+    background:#111;
+
+    border:1px solid #333;
+
+    color:white;
+
+    border-radius:10px;
+
+    font-size:17px;
+
+}
+
+.attendance{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:50px;
+
+    margin:30px 0;
+
+}
+
+button{
+
+    margin-top:20px;
+
+    padding:18px 60px;
+
+    border:none;
+
+    background:#C8A15A;
+
+    color:#111;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    border-radius:40px;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* Footer */
+
+footer{
+
+    padding:100px 30px;
+
+    text-align:center;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+footer h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+footer p{
+
+    color:#aaa;
+
+    margin-top:15px;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:52px;
+
+}
+
+.welcome{
+
+width:100%;
+
+font-size:18px;
+
+}
+
+.event-card{
+
+padding:35px;
+
+}
+
+.section-title{
+
+font-size:40px;
+
+}
+
+.rsvp h2{
+
+font-size:42px;
+
+}
+
+}
